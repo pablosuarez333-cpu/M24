@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Geek | APIs públicas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+
+    <!-- JS -->
+    <script src="js/app.js" defer></script>
+
+    <link rel="stylesheet" href="styles/scss/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal Geek</h1>
+        <nav>
+            <ul>
+                <li><a href="#rickmorty">Rick & Morty</a></li>
+                <li><a href="#tv">Series</a></li>
+                <li><a href="#memes">Memes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- RICK AND MORTY (FETCH) -->
+        <section id="rickmorty">
+            <h2>Personajes</h2>
+            <button id="btnRick">Cargar personajes</button>
+            <div id="rickContainer"></div>
+        </section>
+
+        <!-- TVMAZE (AXIOS) -->
+        <section id="tv">
+            <h2>Buscar series</h2>
+            <input type="text" id="tvQuery" placeholder="Ej: breaking bad">
+            <button id="btnTV">Buscar</button>
+            <div id="tvContainer"></div>
+        </section>
+
+        <!-- IMGFLIP -->
+        <section id="memes">
+            <h2>Memes</h2>
+            <button id="btnMemes">Cargar memes</button>
+            <div id="memeContainer"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Consumo de APIs públicas con Fetch y Axios</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+@use "../base/variables" as v;
+input {
+    padding: 0.5rem;
+    border-radius: v.$radius;
+    border: 1px solid v.$gray;
+}

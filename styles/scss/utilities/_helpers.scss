@@ -1,0 +1,17 @@
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin card-base {
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+@mixin hover-lift {
+    &:hover {
+        transform: translateY(-5px);
+    }
+}

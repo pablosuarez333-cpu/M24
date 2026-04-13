@@ -1,0 +1,14 @@
+@use "../base/variables" as v;
+@use "../utilities/helpers" as h;
+.card {
+    width: 200px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    @include h.card-base;
+    @include h.hover-lift;
+    img {
+        width: 100%;
+        border-radius: v.$radius;
+    }
+}

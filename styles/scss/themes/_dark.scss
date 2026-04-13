@@ -1,0 +1,19 @@
+@use "../base/variables" as v;
+body.theme-dark {
+    background: v.$dark-bg;
+    color: #e2e8f0;
+    header {
+        background: #020617;
+    }
+    .card {
+        background: v.$dark-card;
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+    }
+    button {
+        background: #22c55e;
+        color: black;
+        &:hover {
+            background: #4ade80;
+        }
+    }
+}
